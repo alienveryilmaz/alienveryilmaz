@@ -17,29 +17,17 @@
 
 ## 🚀 What I Do
 I’ve worked on projects across different domains, including software development, system design, and artificial intelligence, with a strong focus on building real-world, production-ready systems.
+### 📱 Featured mobile project
+
+#### [TwoCAN Together](https://github.com/alienveryilmaz/twocan-together-case-study)
+
+A React Native app for finding people to share a hobby, join an event, or collaborate on a project. I worked on activity onboarding, community privacy, Firebase entitlements, and the iOS beta release. The case study also covers how the team moved discovery to bounded Firestore queries and kept profile browsing responsive.
+
+[Interactive web demo](https://www.twocan.app/#discovery) · [iOS beta](https://testflight.apple.com/join/De44gQS9)
+
 ### 🤖 Artificial Intelligence
-Below are **two production-level AI systems** that I chose to **highlight** as representative examples of my AI-focused work:
-> Live product access and system-level explanations are available in the repository.
 
-- ✅ **Fine-tuned LLMs** for domain-specific behavior  
-- ✅ **RAG (Retrieval-Augmented Generation)** systems  
-- ✅ **Custom AI workflows** (multi-step reasoning, context memory, decision flow)
-- ✅ AI that **talks differently to each user** based on personality & relationship context
-
----
-
-### 📱 Mobile Development (React Native)
-
-#### ❤️ AI-Powered Dating App
-A fully custom dating platform built with **React Native**, featuring:
-> The repository includes Figma designs and product-level implementation details.
-
-- 🧪 Personality & compatibility **tests**
-- 📊 A **custom matching algorithm** that calculates user-specific compatibility scores
-- 🤖 An **AI relationship assistant** that talks personally to each user
-- 🔐 Auth, user profiles, matching logic, AI integration
-
-> This is not a template app — it’s a **behavior-driven system**.
+[Self Finder](https://github.com/alienveryilmaz/selffinder-ai-case-study) documents my work on fine-tuning, retrieval-augmented generation, and multi-step LLM workflows for temperament-based guidance.
 
 ---
 
